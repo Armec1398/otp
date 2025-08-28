@@ -1,12 +1,14 @@
 {
-  "name": "otp",
-  "version": "0.1.0",
+  "name": "otp-login-system",
+  "version": "1.0.0",
+  "description": "سیستم لاگین با شماره موبایل و کد تایید OTP",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "react": "19.1.0",
